@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylish Perfumes Matias</title>
+    <!-- SEO y Vista Previa de Enlaces (Open Graph) -->
+    <meta name="description" content="La esencia que te define. Encuentra tu fragancia ideal para cada ocasión.">
+    <meta property="og:title" content="Stylish Perfumes Matias">
+    <meta property="og:description" content="La esencia que te define. Encuentra tu fragancia ideal para cada ocasión.">
+    <meta property="og:image" content="img/logo.png">
+    <meta property="og:type" content="website">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=6">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#ff5500">
+    <link rel="apple-touch-icon" href="img/logo.png">
+</head>
+<body>
+    
+    <!-- PANTALLA DE CARGA MEJORADA (Elegante y Premium) -->
+    <div id="splash-screen" onclick="dismissSplash()">
+        <div class="splash-content">
+            <div class="splash-ring"></div>
+            <div class="splash-ring-inner"></div>
+            <img src="img/logo.png" alt="Logo de la Tienda" class="splash-logo">
+            <div class="splash-loading-text">
+                CARGANDO EXPERIENCIA<span class="dots">...</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- PANTALLA DE SUSPENSIÓN REMOTA (SaaS Kill Switch) -->
+    <div id="system-suspended-screen" style="display: none;">
+        <!-- Efecto de Orbes de Fondo -->
+        <div class="orbs-background">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="suspended-content">
+            <img src="img/growisotipo.png" alt="Grow Studio" style="width: 120px; margin-bottom: 25px; animation: pulse 2s infinite; filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.8));">
+            <h2 style="font-size: 2rem; margin-bottom: 15px;">Sitio en Mantenimiento</h2>
+            <p style="font-size: 1.1rem; color: #ddd;">Estamos realizando actualizaciones importantes.<br>Por favor, regresa más tarde.</p>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo-container">
+            <img src="img/logo.png" alt="Logo de la Tienda" id="header-logo">
+        </div>
+    </header>
+
+    <!-- HERO IMPACTANTE -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-pill"><i class="fa-solid fa-star text-yellow"></i> ELEGANCIA Y FRESCURA</div>
+            <h1 class="hero-title">STYLISH PERFUMES <span class="text-gradient">MATIAS</span></h1>
+            <p class="hero-subtitle">La esencia que te define. Encuentra tu fragancia ideal para cada ocasión.</p>
+            
+            <div class="hero-features">
+                <span class="feat-badge"><i class="fa-solid fa-droplet text-yellow"></i> Larga Duración</span>
+                <span class="feat-badge"><i class="fa-solid fa-spray-can text-yellow"></i> Aromas Únicos</span>
+                <span class="feat-badge"><i class="fa-solid fa-gem text-yellow"></i> Alta Calidad</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENÚ / CATÁLOGO -->
+    <main>
+
+        
+        <!-- BANNER DE CERRADO -->
+        <div id="store-closed-banner" class="store-closed-banner" style="display: none;">
+            <i class="fa-solid fa-store-slash"></i>
+            <span id="store-closed-text">Actualmente estamos CERRADOS.</span>
+        </div>
+
+        <!-- CARRUSEL DE PROMOS -->
+        <div id="promo-carousel" class="promo-carousel" style="display: none;">
+            <div class="carousel-track" id="carousel-track">
+                <!-- Las imágenes se inyectan aquí -->
+            </div>
+        </div>
+
+        <!-- BEST SELLERS -->
+        <div class="menu-header" style="margin-top: 40px;">
+            <h2 class="section-title" style="font-size: 1.8rem;">RECOMENDADOS</h2>
+            <p style="color: #aaa; margin-top: 5px;">Las fragancias más buscadas por nuestros clientes.</p>
+        </div>
+        <div class="menu-grid" id="best-sellers-grid" style="margin-bottom: 50px;">
+            <!-- Generado dinamicamente -->
+        </div>
+
+        <div class="menu-header">
+            <h2 class="section-title">COLECCIÓN COMPLETA</h2>
+        </div>
+
+        <!-- CONTENEDOR DE FILTROS DINÁMICOS -->
+        <div id="menu-filters" class="filters-container">
+            <!-- Los botones se generarán desde app.js -->
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+            <!-- Carga dinámica desde app.js -->
+        </div>
+    </main>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <h2 class="section-title" style="text-align: center; font-size: 1.8rem; margin-bottom: 30px;">LO QUE DICEN DE NOSOTROS</h2>
+        <div class="testimo-grid">
+            <div class="testimo-card">
+                <div class="stars"><i class="fa-solid fa-star text-yellow"></i><i class="fa-solid fa-star text-yellow"></i><i class="fa-solid fa-star text-yellow"></i><i class="fa-solid fa-star text-yellow"></i><i class="fa-solid fa-star text-yellow"></i></div>
+                <p>"La fijación es increíble, me duró todo el día en la piel. Definitivamente volveré a comprar."</p>
+                <strong>- Valeria C.</strong>
+            </div>
+            <div class="testimo-card">
+                <div class="stars"><i class="fa-solid fa-star text-yellow"></i><i class="fa-solid fa-star text-yellow"></i><i class="fa-solid fa-star text-yellow"></i><i class="fa-solid fa-star text-yellow"></i><i class="fa-solid fa-star text-yellow"></i></div>
+                <p>"Compré Deep Blue a ciegas por la descripción y ha sido la mejor compra. Atención de lujo."</p>
+                <strong>- Miguel A.</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <a href="https://instagram.com/StylishPerfumesMatias" target="_blank" rel="noopener" class="instagram-card">
+                <i class="fa-brands fa-instagram text-gradient" style="font-size: 2rem;"></i>
+                <span>Síguenos en Instagram<br><strong class="ig-handle">@StylishPerfumesMatias</strong></span>
+            </a>
+            
+            <div class="agency-signature">
+                <p>DESARROLLADO CON PASIÓN POR</p>
+                <!-- ENLACE A GROW STUDIO -->
+                <a href="https://growstudioweb.vercel.app" target="_blank" rel="noopener" class="grow-brand" style="text-decoration: none;">
+                    <i class="fa-solid fa-code"></i> GROW STUDIO
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DEL CARRITO -->
+    <button class="cart-fab" id="cart-fab" onclick="toggleCart()">
+        <i class="fa-solid fa-bag-shopping fa-xl"></i>
+        <span class="cart-count" id="cart-count">0</span>
+    </button>
+
+    <!-- MODAL DEL CARRITO -->
+    <div class="modal-overlay" id="cart-modal">
+        <div class="cart-container">
+            <!-- CABECERA FIJA -->
+            <div class="cart-header">
+                <h3><i class="fa-solid fa-bag-shopping text-yellow"></i> TU PEDIDO</h3>
+                <div class="bcv-badge cart-bcv" style="font-size: 0.75rem; padding: 4px 10px;">
+                    <i class="fa-solid fa-money-bill-trend-up text-yellow"></i> <span id="bcv-value">764.35</span> Bs
+                </div>
+                <button class="close-btn" onclick="toggleCart()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <!-- CUERPO SCROLLEABLE -->
+            <div class="cart-body">
+                <!-- 1. FORMULARIO DE ENVÍO -->
+                <div class="cart-form-section">
+                    <h4 class="section-heading">Datos de Entrega</h4>
+                    
+
+                    
+                    <div class="form-group">
+                        <label class="form-label"><i class="fa-solid fa-user text-yellow"></i> Tu Nombre Completo:</label>
+                        <input type="text" id="customer-name" class="form-input" placeholder="Ej. María Pérez">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label"><i class="fa-solid fa-location-dot text-yellow"></i> Tu Dirección Exacta:</label>
+                        <input type="text" id="customer-address" class="form-input" placeholder="Manzana, Casa, Punto de referencia">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label"><i class="fa-solid fa-comment-dots text-yellow"></i> Nota para el pedido (Opcional):</label>
+                        <textarea id="customer-notes" class="form-input" placeholder="Ej. Sin salsas, alergia al maní..." rows="2" style="resize: none;"></textarea>
+                    </div>
+                </div>
+
+                <!-- 2. FORMA DE PAGO -->
+                <div class="cart-form-section">
+                    <h4 class="section-heading">Forma de Pago</h4>
+                    <div class="form-group">
+                        <select id="payment-method" class="form-select" onchange="togglePaymentDetails()">
+                            <option value="Pago Móvil">Pago Móvil</option>
+                            <option value="Divisas (Efectivo)">Divisas (Efectivo)</option>
+                            <option value="USDT" disabled>USDT (Próximamente)</option>
+                        </select>
+                    </div>
+
+                    <!-- DATOS DE PAGO MÓVIL -->
+                    <div id="pago-movil-details" class="payment-details-box">
+                        <p class="payment-instruction">Copia los datos para realizar tu pago:</p>
+                        
+                        <div class="copy-row">
+                            <div class="copy-label">Teléfono:</div>
+                            <div class="copy-box">
+                                <span id="pm-phone">04120000000</span>
+                                <button type="button" class="copy-btn" onclick="copyToClipboard('pm-phone', this)"><i class="fa-regular fa-copy"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="copy-row">
+                            <div class="copy-label">Cédula:</div>
+                            <div class="copy-box">
+                                <span id="pm-id">V-00000000</span>
+                                <button type="button" class="copy-btn" onclick="copyToClipboard('pm-id', this)"><i class="fa-regular fa-copy"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="copy-row">
+                            <div class="copy-label">Banco:</div>
+                            <div class="copy-box">
+                                <span id="pm-bank">0102 - Venezuela</span>
+                                <button type="button" class="copy-btn" onclick="copyToClipboard('pm-bank', this)"><i class="fa-regular fa-copy"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="copy-row highlight-copy">
+                            <div class="copy-label">Monto Exacto:</div>
+                            <div class="copy-box">
+                                <span id="pm-amount">0.00 Bs</span>
+                                <button type="button" class="copy-btn" onclick="copyToClipboard('pm-amount', this)"><i class="fa-regular fa-copy"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. RESUMEN DE PRODUCTOS -->
+                <div class="cart-items-section">
+                    <h4 class="section-heading">Productos Seleccionados</h4>
+                    <div id="cart-items">
+                        <p class="empty-cart">Tu carrito está vacío.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FOOTER FIJO CON TOTALES -->
+            <div class="cart-footer">
+                <div class="totals">
+                    <div class="total-row">
+                        <span>Subtotal Productos:</span>
+                        <span id="summary-subtotal">$0.00</span>
+                    </div>
+
+                    <div class="total-row grand-total">
+                        <span>TOTAL A PAGAR:</span>
+                        <div class="total-box">
+                            <span id="summary-total-usd">$0.00</span>
+                            <span class="total-bs" id="summary-total-bs">0.00 Bs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="whatsapp-btn" onclick="sendOrder()">
+                    <i class="fa-brands fa-whatsapp fa-xl"></i> ENVIAR PEDIDO POR WHATSAPP
+                </button>
+            </div>
+        </div>
+    <!-- SCRIPTS -->
+    <script src="js/app.js?v=5" charset="utf-8"></script>
+    <script>
+        // Registro de Service Worker para PWA (Instalación Offline)
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js')
+                    .then(reg => console.log('PWA ServiceWorker registrado'))
+                    .catch(err => console.error('PWA ServiceWorker falló:', err));
+            });
+        }
+    </script>
+</body>
+</html>
