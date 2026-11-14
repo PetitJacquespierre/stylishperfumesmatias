@@ -1,7 +1,7 @@
 // Estado de la App
 let products = [];
 let cart = [];
-let bcvRate = 764.35; 
+let bcvRate = parseFloat(localStorage.getItem("bcvRateCache_v3")) || 914.02; 
 const WHATSAPP_NUMBER = "584246632797"; // CAMBIAR AL NÚMERO DEL CLIENTE
 const MENU_API_URL = "URL_DEL_GOOGLE_SHEET_DEL_CLIENTE_AQUI"; // CAMBIAR ESTO
 
@@ -230,7 +230,7 @@ function renderPromos(promos) {
 // =========================================
 // FETCH: TASA BCV EN VIVO (Scraping API BCV)
 // =========================================
-const URL_API_DIVISAS_BCV = "https://script.google.com/macros/s/AKfycbwsoD8ahtAQUqfY0TQWf3-dDs29HL8kEJa2t-mjDR3PAo3exTTmtSwXqYuNB2ob5dFpgw/exec";
+const URL_API_DIVISAS_BCV = "https://admin-growstudio.vercel.app/api/bcv";
 
 async function fetchBCVRate() {
     try {
